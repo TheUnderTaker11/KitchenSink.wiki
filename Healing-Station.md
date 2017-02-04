@@ -1,0 +1,2 @@
+This block has a configurable range, and heals you every second, by default it heals 2 hearts but that can also be changed in the config. The effects stack, so if you have 2 healing blocks placed it will heal you for 4 hearts a second.   
+![Healing station](http://imgur.com/7EQ2cbp.jpg)
