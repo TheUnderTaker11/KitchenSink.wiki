@@ -13,5 +13,5 @@
 * Blocks
   * [Colored Blocks](https://github.com/TheUnderTaker11/KitchenSink/wiki/Colored-Blocks)
   * [Trash Can](https://github.com/TheUnderTaker11/KitchenSink/wiki/Trash-Can)
-  * [Healing Station]
-  * [Quarry]
+  * [Healing Station](https://github.com/TheUnderTaker11/KitchenSink/wiki/Healing-Station)
+  * [Quarry](https://github.com/TheUnderTaker11/KitchenSink/wiki/Quarry)
