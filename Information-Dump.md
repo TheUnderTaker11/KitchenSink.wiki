@@ -51,10 +51,10 @@
 
  * Lapis Pickaxe: A pickaxe you can level up! Rare ores(Diamond, emerald, quartz, and gold) and also obsidian give 4 xp per block, ores like coal, iron, lapis, and redstone give 3 xp per block, and all other blocks give 1 xp per block.    
 **Different add-on's available for lapis Pick**
- * Add speed
- * Make it auto repair
- * Make it work like the magnet
- * Add the ability to get xp from it on right click.(One right click per 30 blocks)
+  * Add speed
+  * Make it auto repair
+  * Make it work like the magnet
+  * Add the ability to get xp from it on right click.(One right click per 30 blocks)
 
 
  * Hand of Death: The Death Sythe is powerful, but not precice. You want a weapon of more immence power, so you made this. It does 1000's of damage, if they survive then if inactive sets them to half a heart, if active it sets them to 0 hearts.(Some bosses and mobs may not drop loot when this happens though)a
@@ -78,4 +78,4 @@
  * Trash Can: Can't be opened but any items you pipe in with hoppers or mod pipes will be deleted. Useful for deleting a few of my items that are otherwise indestructible.
 
 
- * Quarry: Place this block and either right click it with coal/charcoal/coal blocks, or just pipe them in with hoppers/other mods pipes to give it energy. Each coal=8 energy, and it's 1 energy used for each block broken. It auto outputs to whatever inventory is above it, and will stop mining if there is nothing it can push the items in to. Giving it a redstone signal will stop it from mining. This has been made with FunkyLocomotion type mods in mind, so I suggest using those to automate moving this quarry!
+ * Quarry: Place this block and either right click it with coal/charcoal/coal blocks, or just pipe them in with hoppers/other mods pipes to give it energy. Each coal=8 energy, and it's 1 energy used for each block broken. It auto outputs to whatever inventory is above it, and will stop mining if there is nothing it can push the items in to. Giving it a redstone signal will stop it from mining.
