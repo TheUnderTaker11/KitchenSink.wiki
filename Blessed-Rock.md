@@ -1,0 +1,1 @@
+Though it may look like a normal rock, this rock has been imbued with the powers of angels. While this rock is in your inventory, you will have the ability to take flight at any time you like by double tapping space-bar.(This will also work in any Baubles slot.)
