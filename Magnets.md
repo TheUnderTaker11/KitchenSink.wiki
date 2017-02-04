@@ -1,5 +1,7 @@
 ## Magnets have 6 tiers, each requiring 4 of the previous tier to make.(Note all ranges are not exact)
-These item magnets use more magic than anything, any items or XP within the range of each magnet will instantly be put in your inventory, this works through walls, lava, fire, etc.
+These item magnets use more magic than anything, any items or XP within the range of each magnet will instantly be put in your inventory, this works through walls, lava, fire, etc. Shift right click to toggle the magnet, it will glow enchanted when it is active.
+
+
 **All magnets can be temporarily disabled by holding shift.**
 * Tier 1- Range: 2
 * Tier 2- Range: 3
@@ -10,3 +12,4 @@ These item magnets use more magic than anything, any items or XP within the rang
 
 There is also a magnet ring, which you can craft with any tier of magnet and turn said magnet into a Bauble.
 
+![Steve holding a magnet](http://imgur.com/9uaTF7M.jpg)
