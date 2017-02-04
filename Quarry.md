@@ -6,4 +6,5 @@ This block runs on what I call Sink Energy, or SE for short. Right click it with
 * Give the quarry a redstone signal to disable it
 * The range and ticks between each block broken is configurable.
 * Right clicking with an empty hand while the quarry has 0 energy will tell you the diameter of the area it will mine based on the servers config.
-* The quarry auto-outputs to any inventory above it, but items can be extracted from any side.
+* The quarry auto-outputs to any inventory above it, but items can be extracted from any side.   
+![Quarry](http://imgur.com/Jqss3d4.jpg)
