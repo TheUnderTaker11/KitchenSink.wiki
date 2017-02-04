@@ -1,0 +1,1 @@
+This is such an ugly block I refuse to put a picture here, but regardless it is still useful. Right click to open it's gui, and anything you put into the 1 slot it has will be deleted forever. You can also pump items in via hoppers or item pipes from other mods.
