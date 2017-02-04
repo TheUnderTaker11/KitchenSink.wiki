@@ -1,0 +1,2 @@
+Colored blocks are just simply that, colored blocks. There are 10 colors to choose from right now, and all are solid colors. I will add blocks/tweak colors upon request.   
+![Colors!](http://imgur.com/UzkHrn9)
