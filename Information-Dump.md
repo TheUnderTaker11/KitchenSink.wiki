@@ -1,4 +1,4 @@
-## Below is all info about all items/blocks in this mod all on one page.
+## Below is all info about all items/blocks in this mod all on one page. I don't keep it very updated so it may not be 100% accurate but it should be close enough for most things. It is from version 1.12
 
  * Angelic Ingot: Ingots that have been blessed by angels themselves, used to make blessed Tools
 
@@ -12,7 +12,7 @@
  * Blessed Metal Sword: Right click gives Resistance 2 buff, hold to keep the buff on, but unlike blocking you can still hit while holding right click. Without enchants it does 12 damage to all mobs but zombies, and does 200 damage against zombies.
 
 
- * Nugget of Death: 2 will drop when you kill the wither, used to craft Essence of God and Ingots of Death
+ * Nugget of Death: 3 will drop when you kill the wither, used to craft Essence of God and Ingots of Death
 
 
  * Ingot of Death: Used in crafting death's scythe, among other things.
@@ -24,7 +24,7 @@
  * Blessed Rock: Blesses the Player with flight, as long as it is in their inventory.(Be careful, the instant you take it out, your flight is lost, even when picking it up out of your inventory to move to a different spot. *Works as a Bauble*
 
 
- * Essence of God: Its more of an idea than it is an item, easily lost due to the fact it can not be seen. Used in crafting recipes.
+ * Essence of God: Its more of an idea than it is an item. Used in crafting recipes.
 
 
  * God's Tool: Infinite durability, insta-mines everything, even when flying or swimming. Right click to get a boost of speed and saturation for about 1 minute. Right click only works for the player who crafted it. Spawning in creative will make the right click not work.(Still digs the same)
