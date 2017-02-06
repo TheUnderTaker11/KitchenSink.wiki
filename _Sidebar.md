@@ -15,3 +15,4 @@
   * [Trash Can](https://github.com/TheUnderTaker11/KitchenSink/wiki/Trash-Can)
   * [Healing Station](https://github.com/TheUnderTaker11/KitchenSink/wiki/Healing-Station)
   * [Quarry](https://github.com/TheUnderTaker11/KitchenSink/wiki/Quarry)
+  * [Blessed Furance](https://github.com/TheUnderTaker11/KitchenSink/wiki/Blessed-Furnace)
