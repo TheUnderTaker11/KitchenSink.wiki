@@ -3,6 +3,7 @@
 * Items
   * [Crafting Components](https://github.com/TheUnderTaker11/KitchenSink/wiki/Crafting-Components)
   * [Lapis Pickaxe](https://github.com/TheUnderTaker11/KitchenSink/wiki/Lapis-Pickaxe)
+  * [Angel Armor Ring](https://github.com/TheUnderTaker11/KitchenSink/wiki/Angel-Armor-Ring)
   * [Blessed Tools](https://github.com/TheUnderTaker11/KitchenSink/wiki/Blessed-Tools)
   * [Blessed Rock](https://github.com/TheUnderTaker11/KitchenSink/wiki/Blessed-Rock)
   * [Magnets](https://github.com/TheUnderTaker11/KitchenSink/wiki/Magnets)
